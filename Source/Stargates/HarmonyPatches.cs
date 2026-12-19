@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using System.Text;
 using HarmonyLib;
 using RimWorld;
@@ -15,7 +16,9 @@ public class HarmonyPatches
     static HarmonyPatches()
     {
         Harmony harmony = new Harmony("CCYT.StargatesMod");
-        harmony.PatchAll();
+
+        var assembly = Assembly.GetExecutingAssembly();
+        harmony.PatchAll(assembly);
     }
 }
 
