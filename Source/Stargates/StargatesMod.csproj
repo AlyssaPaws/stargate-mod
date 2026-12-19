@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<OutputType>Library</OutputType>
-		<TargetFramework>net48</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<ImplicitUsings>disable</ImplicitUsings>
 		<Nullable>disable</Nullable>
 		<LangVersion>14</LangVersion>
@@ -12,19 +12,19 @@
 	</PropertyGroup>
 
 	<PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
-		<OutputPath>../../1.6/Assemblies</OutputPath>
+		<OutputPath>../../1.7/Assemblies</OutputPath>
 		<DebugSymbols>false</DebugSymbols>
 		<DebugType>pdbonly</DebugType>
 	</PropertyGroup>
 
 	<PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
-		<OutputPath>../../1.6/Assemblies</OutputPath>
+		<OutputPath>../../1.7/Assemblies</OutputPath>
 		<DebugType>none</DebugType>
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4633" />
-		<PackageReference Include="Lib.Harmony.Ref" Version="2.4.2" />
+		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5041" />
+		<PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.11" />
 	</ItemGroup>
 
 	<PropertyGroup>
